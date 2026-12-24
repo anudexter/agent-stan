@@ -1,0 +1,10 @@
+# secrets and personal settings
+.env
+config/*
+!config/*.example.*
+# prospects, contacts, drafts and logs
+data/
+logs/
+reports/
+__pycache__/
+*.pyc
