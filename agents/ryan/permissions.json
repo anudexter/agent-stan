@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch",
+      "Edit(data/drafts/pending/**)",
+      "Edit(data/research/**)",
+      "Edit(data/questions/*.json)",
+      "Edit(data/work/ryan_log.md)",
+      "Bash(python -m stan profile *)",
+      "Bash(python3 -m stan profile *)",
+      "PowerShell(python -m stan profile *)",
+      "PowerShell(python3 -m stan profile *)"
+    ],
+    "deny": [
+      "Read(.env)",
+      "Edit(.env)"
+    ]
+  }
+}
