@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch",
+      "Edit(data/inbox/**)",
+      "Edit(data/questions/*.json)",
+      "Edit(data/work/john_log.md)",
+      "Bash(python -m stan profile *)",
+      "Bash(python -m stan ads *)",
+      "Bash(python3 -m stan profile *)",
+      "Bash(python3 -m stan ads *)",
+      "PowerShell(python -m stan profile *)",
+      "PowerShell(python -m stan ads *)",
+      "PowerShell(python3 -m stan profile *)",
+      "PowerShell(python3 -m stan ads *)"
+    ],
+    "deny": [
+      "Read(.env)",
+      "Edit(.env)",
+      "Read(data/replies/**)"
+    ]
+  }
+}
