@@ -1,0 +1,14 @@
+{
+  "weights": {
+    "META_ADS_LIVE": 3,
+    "FUNDED": 2,
+    "HIRING_SALES": 2,
+    "GOOGLE_ADS_TAG": 1,
+    "META_PIXEL": 1,
+    "LEAD_FORM": 1,
+    "WHATSAPP_BUTTON": 1
+  },
+  "must_have": [],
+  "exclude": [],
+  "incumbent_tools": []
+}

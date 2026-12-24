@@ -1,0 +1,2 @@
+# One email address or domain per line. A domain also covers its subdomains.
+# Add your customers and competitors here.
