@@ -1,18 +1,33 @@
 # Agent Stan
 
-An AI sales team that runs on your own computer, on your [Claude Code](https://claude.com/claude-code) plan. **John** finds companies worth talking to. **Ryan** writes to them. **Stan** checks every claim before you see it. Nothing goes out until you approve it.
+[![Tests](https://github.com/anudexter/agent-stan/actions/workflows/tests.yml/badge.svg)](https://github.com/anudexter/agent-stan/actions/workflows/tests.yml)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-1d6b4f)](LICENSE)
+![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-1d6b4f)
 
-![The review page: Stan's verdict on each claim, next to the message it belongs to](docs/review.png)
+**A free, open-source AI sales team that checks its own facts before you hit send.**
+
+**John** finds companies worth talking to. **Ryan** writes to them. **Stan** opens the sources and checks every claim. You approve, and only then does anything go out.
+
+![Demo: Stan catches a made-up claim, and you approve a checked one](docs/demo.gif)
+
+- **Facts get checked.** Every claim is marked confirmed, wrong or not confirmed, and a wrong one blocks the message.
+- **Yours.** It runs on your own computer, and your prospect list, drafts and replies are stored there as plain files. Only what an agent is working on goes to Claude.
+- **No extra subscriptions.** It uses the [Claude Code](https://claude.com/claude-code) plan you already have. No sales database or separate AI key needed.
+- **Any business.** Describe what you sell and who buys it in one text file. Works for software, agencies, clinics, property, education, shops and more.
 
 ## Try it in a minute
 
-With Python 3.11 or newer, download this repository and run:
+You need Python 3.11 or newer. The demo uses invented companies, needs no account and sends nothing.
 
 ```bash
+git clone https://github.com/anudexter/agent-stan
+cd agent-stan
 python -m stan demo
 ```
 
-On Windows you can double-click `Try the demo.cmd`. It opens the dashboard with invented companies, needs no account and sends nothing.
+On Windows you can also [download the ZIP](https://github.com/anudexter/agent-stan/archive/refs/heads/main.zip) and double-click `Try the demo.cmd`.
+
+If you find it useful, a star helps other people find it.
 
 ## How it works
 
@@ -70,7 +85,8 @@ Then:
 
 1. Fill in `config/icp.md` (your product and customers) and `config/sender.md` (your signature).
 2. Put your Gmail address and an [app password](https://support.google.com/accounts/answer/185833) in `.env`. WhatsApp is optional.
-3. Run `python -m stan doctor`, then open <http://localhost:8765>.
+3. Outside India, set `timezone` and `ads_country` in `config/settings.json`.
+4. Run `python -m stan doctor`, then open <http://localhost:8765>.
 
 Or open the folder in Claude Code and say **"Set this up for me"**. Later, ask it **"What needs me today?"**
 
@@ -105,6 +121,7 @@ Back up your folder first. Replace the program files and keep your own `data` an
 
 ## Good to know
 
+- This is a new project. Start with a few drafts, and [open an issue](https://github.com/anudexter/agent-stan/issues) if something breaks.
 - Your computer must be on. Each run uses your Claude plan's allowance, and there are daily limits for each agent.
 - John stops searching when 30 drafts are waiting for you.
 - Stan is an AI and can be wrong. Open the source before you approve a claim that matters.
@@ -125,3 +142,9 @@ config/    example settings; your own copies stay out of git
 tools/     Google Sheet script
 tests/     automated tests
 ```
+
+Ideas and fixes are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Licence
+
+[MIT](LICENSE). Use it in your business, change it, and share it.
